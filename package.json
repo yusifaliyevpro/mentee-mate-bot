@@ -39,10 +39,10 @@
     "check": "greenly"
   },
   "dependencies": {
-    "grammy": "1.48.0"
+    "grammy": "1.48.1"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "5.20261217.1",
+    "@cloudflare/workers-types": "5.20261223.1",
     "@types/node": "24.19.5",
     "greenly": "1.6.0",
     "oxfmt": "0.84.0",
